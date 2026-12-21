@@ -1,0 +1,5 @@
+*.log
+Tree_Bench_export.txt
+Tree_Example_export.txt
+Tree_Test_export.txt
+Tree_v*_backup.au3
